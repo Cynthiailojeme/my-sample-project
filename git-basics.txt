@@ -1,0 +1,5 @@
+Staging (git add): Selects which changes you want to include in your next commit.
+It lets you group related changes together before saving them.
+
+Committing (git commit): Takes a permanent snapshot of the staged changes
+and saves it to the project history with a message explaining what changed.
