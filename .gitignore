@@ -1,0 +1,14 @@
+# Log files
+*.log
+logs/
+
+# Environment files
+*.env
+.env
+
+# Editor/system files
+.DS_Store
+.vscode/
+*.swp
+__pycache__/
+*.pyc
